@@ -53,7 +53,7 @@ test.describe('Links e recursos — André clica em tudo', () => {
 
   test('TorBox referral link correcto em /guias/torbox', async ({ page }) => {
     await page.goto('/guias/torbox');
-    const correct = 'torbox.app/subscription?referral=d1e02b8c-a3e4-48bd-a6be-70fbb1f42fe9';
+    const correct = 'torbox.app/subscription?referral=bda0bec7-9a7d-4e9d-ae95-6422efe6396c';
     const links = await page.locator(`a[href*="torbox.app/subscription"]`).all();
     expect(links.length, 'Link de referral TorBox não encontrado').toBeGreaterThan(0);
     for (const link of links) {

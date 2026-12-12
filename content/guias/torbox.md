@@ -33,7 +33,7 @@ O **TorBox Essential Anual** (~$33) dá para **cerca de 15 meses** com o bónus 
 
 ### 1. Entra pelo link de referência
 
-Usa **[este link](https://torbox.app/subscription?referral=d1e02b8c-a3e4-48bd-a6be-70fbb1f42fe9)** para garantir **+84 dias de bónus** na primeira compra.
+Usa **[este link](https://torbox.app/subscription?referral=bda0bec7-9a7d-4e9d-ae95-6422efe6396c)** para garantir **+84 dias de bónus** na primeira compra.
 
 {{< callout type="warning" >}}
 Se verificares a conta pelo e-mail de confirmação **antes de pagar**, o código de referência pode ser removido. Volta a clicar no link acima antes de finalizar o pagamento.
@@ -122,6 +122,6 @@ Se ainda não o fizeste, usa o QuickStart PT para instalar o pack completo com o
 
 ## Links
 
-- [TorBox (com link de referência +84 dias)](https://torbox.app/subscription?referral=d1e02b8c-a3e4-48bd-a6be-70fbb1f42fe9)
+- [TorBox (com link de referência +84 dias)](https://torbox.app/subscription?referral=bda0bec7-9a7d-4e9d-ae95-6422efe6396c)
 - [API Key TorBox](https://torbox.app/settings?section=account)
 - [Torrentio](https://torrentio.strem.fun/configure)
